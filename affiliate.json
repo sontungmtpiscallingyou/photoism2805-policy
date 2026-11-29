@@ -1,10 +1,51 @@
 {
   "markets": {
     "com.shopee.vn": {
-      "badge_text": "DEAL HOT SHOPEE",
-      "headline": "Phụ Kiện Chụp Ảnh & Idol Cực Xinh ✨",
-      "cta_text": "Xem ngay",
-      "items": []
+      "badge_text": "Gợi ý phụ kiện Tinh Hà Say Hi • Tiếp thị liên kết",
+      "headline": "Phụ Kiện & Merch Tinh Hà Say Hi Cực Hot ✨",
+      "cta_text": "Sắm trên Shopee",
+      "items": [
+        {
+          "id": "thsh_vn_01",
+          "title": "Box Lomo Card 55 Tấm Tinh Hà Say Hi Sưu Tầm Idol Cực Đẹp",
+          "price": "29.000đ",
+          "original_price": "49.000đ",
+          "image_url": "https://down-aka-vn.img.susercontent.com/vn-11134207-81ztc-mseads6modfo60.webp",
+          "aff_link": "https://s.shopee.vn/30pwPFmIhB"
+        },
+        {
+          "id": "thsh_vn_02",
+          "title": "Box 33 Thẻ Bo Góc Photocard Quang Hùng MasterD Kèm Chữ Ký",
+          "price": "25.000đ",
+          "original_price": "45.000đ",
+          "image_url": "https://down-aka-vn.img.susercontent.com/vn-11134207-81ztc-mrpwq3iot3pcdf.webp",
+          "aff_link": "https://s.shopee.vn/9079YIBa5c"
+        },
+        {
+          "id": "thsh_vn_03",
+          "title": "Áo Thun Together We Shine Dương Domic Tinh Hà Say Hi Cotton Thoáng Mát",
+          "price": "139.000đ",
+          "original_price": "199.000đ",
+          "image_url": "https://down-aka-vn.img.susercontent.com/vn-11134207-81ztc-mu64inzego3kc5.webp",
+          "aff_link": "https://s.shopee.vn/4LLJzj1if3"
+        },
+        {
+          "id": "thsh_vn_04",
+          "title": "Thước Kẻ Mica Tinh Hà Say Hi In Hình Idol Siêu Nét 20cm",
+          "price": "15.000đ",
+          "original_price": "29.000đ",
+          "image_url": "https://down-aka-vn.img.susercontent.com/sg-11134201-825a8-muujmtz5a03mf4.webp",
+          "aff_link": "https://s.shopee.vn/5qA7mUaV4D"
+        },
+        {
+          "id": "thsh_vn_05",
+          "title": "Miếng Dán Máy Tính Casio Tinh Hà Say Hi Rhyder x Captain Chống Nước",
+          "price": "19.000đ",
+          "original_price": "35.000đ",
+          "image_url": "https://down-aka-vn.img.susercontent.com/vn-11134201-81ztc-mupq7cuuk8w735.webp",
+          "aff_link": "https://s.shopee.vn/8fUJ9iSoeC"
+        }
+      ]
     }
   }
 }
